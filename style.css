@@ -1,0 +1,59 @@
+.container{
+    width:100vw;
+    height:100vh;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+span{
+    width:50px;
+    height: 50px;
+    background-color: skyblue;
+    display: inline-block;
+    border-radius: 100%;
+    animation: abc;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+span:nth-child(1){
+    background-color: red;
+    border-radius: 100%;
+    animation-delay: 1s;
+}
+span:nth-child(2){
+    background-color: red;
+    border-radius: 100%;
+    animation-delay: 2s;
+}
+span:nth-child(3){
+    background-color: red;
+    border-radius: 100%;
+    animation-delay: 3s;
+}
+span:nth-child(4){
+    background-color: red;
+    border-radius: 100%;
+    animation-delay: 4s;
+}
+span:nth-child(5){
+    background-color: red;
+    border-radius: 100%;
+    animation-delay: 5s;
+}
+span:nth-child(6){
+    background-color: red;
+    border-radius: 100%;
+    animation-delay: 6s;
+}
+@keyframes abc{
+    from{
+        transform: translateZ(0px);
+    }
+    to{
+        transform: translateZ(200px);
+        background-color: green;
+    }
+}
